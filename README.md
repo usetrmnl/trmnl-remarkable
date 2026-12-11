@@ -42,7 +42,9 @@ firmware, and stops if they don't match.
 
 A community tester runs the app daily on a reMarkable 2 (OS 3.27.3.0), where it
 fetches from the Device API and renders real dashboards on the greyscale panel.
-That covers install and everyday refreshing only. The rest of the hardware
+That covers everyday refreshing only. On OS 3.27.3 this installer can leave a
+clean reMarkable 2 crash-looping; the workaround is in
+[#19](https://github.com/usetrmnl/trmnl-remarkable/issues/19). The rest of the hardware
 checklist in [docs/compatibility.md](docs/compatibility.md) — offline restart
 from cache, suspend and resume, reboot, uninstall, and stock recovery — is still
 unconfirmed on this model, as is the reMarkable 1 entirely.
